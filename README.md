@@ -13,3 +13,5 @@ Open `index.html` in a browser.
 
 ## Deployment
 Suitable for Cloudflare Pages, Netlify or any static web host. No build command is required; publish the repository root.
+
+Latest deployment trigger: WhatsApp enquiry integration is included in the current source files.
